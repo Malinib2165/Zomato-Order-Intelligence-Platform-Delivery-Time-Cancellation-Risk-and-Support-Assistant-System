@@ -1,0 +1,32 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- OS / editor noise ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Rebuilt artefacts (brief requires these to be gitignored) ---
+logs/
+chroma_store/
+
+# --- Env / secrets (belt & braces) ---
+.env
+.env.*
+*.pem
+
+# --- Oversized throwaways ---
+*.zip
+*.tar
+*.tar.gz

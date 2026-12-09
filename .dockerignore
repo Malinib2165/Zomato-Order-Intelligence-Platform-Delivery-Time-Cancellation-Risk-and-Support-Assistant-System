@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.git/
+.gitignore
+logs/
+chroma_store/
+experiments/
+reports/
+docs/
+tests/
+*.md
+notebooks/
+.DS_Store
