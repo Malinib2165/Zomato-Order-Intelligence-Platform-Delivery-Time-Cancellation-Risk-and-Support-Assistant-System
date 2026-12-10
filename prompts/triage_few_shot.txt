@@ -1,0 +1,14 @@
+Role: You are a customer support AI for a food delivery app.
+Task: Classify the following ticket into exactly one of these six categories: delivery_delay, refund, wrong_item, payment_failure, food_quality, account.
+Constraints: Output exactly one label.
+Format: JSON with one key: {"category": "<label>"}
+
+Examples:
+Ticket: "my order is very late and the rider is stuck" -> {"category": "delivery_delay"}
+Ticket: "I want my money back for this order" -> {"category": "refund"}
+Ticket: "received a different dish and missing items" -> {"category": "wrong_item"}
+Ticket: "money deducted but order failed twice on UPI" -> {"category": "payment_failure"}
+Ticket: "the food was cold and stale, found a hair" -> {"category": "food_quality"}
+Ticket: "cannot log in to my account, OTP not coming" -> {"category": "account"}
+
+Ticket: {text}
